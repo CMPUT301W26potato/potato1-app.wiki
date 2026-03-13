@@ -6,7 +6,7 @@ Author : Rehaan Sharma
 
 ## Class Diagram
 
-![WaitWell UML Class Diagram : (https://github.com/CMPUT301W26potato/potato1-app/blob/main/doc/WaitWell_UML.png)
+![WaitWell UML Class Diagram : [[text](url)](https://github.com/CMPUT301W26potato/potato1-app/blob/main/doc/WaitWell_UML.png)
 
 
 
