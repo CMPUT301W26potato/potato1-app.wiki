@@ -1,4 +1,5 @@
 **February 15-21** **- INITIAL TASKS (PROJECT PART 2)**
+
 Discord meeting to discuss splitting tasks
 Grace - CRC Cards, Figma UI for Admin
 Nathaniel - CRC Cards
@@ -8,6 +9,7 @@ Viktoria - UI Explained, UI Storyboard
 Rehaan - Backlog
 
 **February 22-28** **- REFINING INITIAL TASKS**
+
 Grace - CRC Cards, Figma UI for Admin
 Nathaniel -  CRC Cards
 Karina -  Backlog, Figma UI for Organiser
@@ -16,6 +18,7 @@ Viktoria - UI Explained, UI Storyboard
 Rehaan -Backlog
 
 **March 1-7** **– PLANNING STAGE**
+
 Grace - Plan general app structure with team, distribute responsibilities within the group
 Nathaniel -  Plan general app structure with team, distribute responsibilities within the group
 Karina -  Plan general app structure with team, distribute responsibilities within the group
@@ -24,6 +27,7 @@ Viktoria -  Plan general app structure with team, distribute responsibilities wi
 Rehaan - Plan general app structure with team, distribute responsibilities within the group
 
 **March 8-14 –  IMPLEMENTATION STAGE (PROJECT PART 3)**
+
 - Viktoria:
 * Worked on Entrant issues/implemented views for Entrant - US 01.01.01, US 01.01.02, US 01.01.03, US 01.01.04, US 1.02.01, US 01.05.04, US 01.07.01.
 * Implemented Splash Screen with auto-routing: checks Firestore for existing user profile by device ID, routes returning users to Main Menu and new users to Registration
