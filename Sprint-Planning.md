@@ -1,30 +1,30 @@
 **February 15-21** **- INITIAL TASKS (PROJECT PART 2)**
 
 Discord meeting to discuss splitting tasks
-Grace - CRC Cards, Figma UI for Admin
-Nathaniel - CRC Cards
-Karina - Backlog, Figma UI for Organiser
-Sarang - UI Explained, UI Storyboard
-Viktoria - UI Explained, UI Storyboard
-Rehaan - Backlog
+* Grace - CRC Cards, Figma UI for Admin
+* Nathaniel - CRC Cards
+* Karina - Backlog, Figma UI for Organiser
+* Sarang - UI Explained, UI Storyboard
+* Viktoria - UI Explained, UI Storyboard
+* Rehaan - Backlog
 
 **February 22-28** **- REFINING INITIAL TASKS**
 
-Grace - CRC Cards, Figma UI for Admin
-Nathaniel -  CRC Cards
-Karina -  Backlog, Figma UI for Organiser
-Sarang -  UI Explained, UI Storyboard
-Viktoria - UI Explained, UI Storyboard
-Rehaan -Backlog
+* Grace - CRC Cards, Figma UI for Admin
+* Nathaniel -  CRC Cards
+* Karina -  Backlog, Figma UI for Organiser
+* Sarang -  UI Explained, UI Storyboard
+* Viktoria - UI Explained, UI Storyboard
+* Rehaan -Backlog
 
 **March 1-7** **– PLANNING STAGE**
 
-Grace - Plan general app structure with team, distribute responsibilities within the group
-Nathaniel -  Plan general app structure with team, distribute responsibilities within the group
-Karina -  Plan general app structure with team, distribute responsibilities within the group
-Sarang -  Plan general app structure with team, distribute responsibilities within the group
-Viktoria -  Plan general app structure with team, distribute responsibilities within the group
-Rehaan - Plan general app structure with team, distribute responsibilities within the group
+* Grace - Plan general app structure with team, distribute responsibilities within the group
+* Nathaniel -  Plan general app structure with team, distribute responsibilities within the group
+* Karina -  Plan general app structure with team, distribute responsibilities within the group
+* Sarang -  Plan general app structure with team, distribute responsibilities within the group
+* Viktoria -  Plan general app structure with team, distribute responsibilities within the group
+* Rehaan - Plan general app structure with team, distribute responsibilities within the group
 
 **March 8-14 –  IMPLEMENTATION STAGE (PROJECT PART 3)**
 
