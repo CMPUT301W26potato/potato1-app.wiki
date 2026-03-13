@@ -7,8 +7,8 @@ Discord meeting to discuss splitting tasks
 * Sarang - UI Explained, UI Storyboard
 * Viktoria - UI Explained, UI Storyboard
 * Rehaan - Backlog
-***
 
+***
 
 **February 22-28** **- REFINING INITIAL TASKS**
 
@@ -19,6 +19,8 @@ Discord meeting to discuss splitting tasks
 * Viktoria - UI Explained, UI Storyboard
 * Rehaan -Backlog
 
+***
+
 **March 1-7** **– PLANNING STAGE**
 
 * Grace - Plan general app structure with team, distribute responsibilities within the group
@@ -27,6 +29,8 @@ Discord meeting to discuss splitting tasks
 * Sarang -  Plan general app structure with team, distribute responsibilities within the group
 * Viktoria -  Plan general app structure with team, distribute responsibilities within the group
 * Rehaan - Plan general app structure with team, distribute responsibilities within the group
+
+***
 
 **March 8-14 –  IMPLEMENTATION STAGE (PROJECT PART 3)**
 
