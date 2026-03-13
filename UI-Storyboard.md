@@ -2,4 +2,4 @@
 
 PDF provided if needed for better resolution but may be a bit laggy and takes a bit to load.
 
-<img width="6000" height="100" alt="Storyboard" src="https://github.com/user-attachments/assets/7008a036-9974-4fb5-b728-50098e168204" />
+<img width="6000" height="1000" alt="Storyboard" src="https://github.com/user-attachments/assets/7008a036-9974-4fb5-b728-50098e168204" />
