@@ -7,6 +7,8 @@ Discord meeting to discuss splitting tasks
 * Sarang - UI Explained, UI Storyboard
 * Viktoria - UI Explained, UI Storyboard
 * Rehaan - Backlog
+***
+
 
 **February 22-28** **- REFINING INITIAL TASKS**
 
@@ -28,7 +30,7 @@ Discord meeting to discuss splitting tasks
 
 **March 8-14 –  IMPLEMENTATION STAGE (PROJECT PART 3)**
 
-- Viktoria:
+Viktoria:
 * Worked on Entrant issues/implemented views for Entrant - US 01.01.01, US 01.01.02, US 01.01.03, US 01.01.04, US 1.02.01, US 01.05.04, US 01.07.01.
 * Implemented Splash Screen with auto-routing: checks Firestore for existing user profile by device ID, routes returning users to Main Menu and new users to Registration
 * Implemented Registration Screen (US 01.07.01): entrants identified by device ID with no username/password, profile saved to Firestore "users" collection, role selection limited to Entrant/Organizer (Admin added manually via Firebase Console)
@@ -41,7 +43,7 @@ Discord meeting to discuss splitting tasks
 * Created test cases using Mockito and Espresso for EventTest, WaitlistEntryTest, and EntrantFlowIntentTest
 * Created supplementary app functionalities (buttons, bottom navigation between screens, fonts, app logo, icons drawables)
 
-- Karina: 
+Karina: 
 * Implemented Organiser views/stories:
 * US 02.01.01 – Create Event and generate event QR code
 * US 02.01.04 – Set and manage event registration period
@@ -64,7 +66,7 @@ Discord meeting to discuss splitting tasks
 * Firebase / Backend Integration
 * Firestore Event creations and updates （Event updates when editing existing events， Automatic event status updates when registration deadlines pass, DeviceUtils.getDeviceId(), local image selection using ActivityResultLauncher, QR generation based on event ID, share functionality using Android Intent)
 
-- Grace: 
+Grace: 
 * Worked on Admin issues/implemented views for Admin - US 03.05.01, US 03.04.01, US 03.02.01, US 03.01.01
 * Implemented Main Menu for navigation to event and profile pages
 * Implemented All Events screen for Admin browsing with delete events functionality
@@ -77,7 +79,7 @@ Discord meeting to discuss splitting tasks
 * Created supplementary app functionalities (eg. back button, main menu, top bar)
 * Added Sprint Planning to Wiki
 
--Nathaniel 
+Nathaniel 
 * Worked on issues for Entrants, mainly notifications and the redraw process for Entrants who did not make the draw: Issues US 01.04.01,US 01.04.02,US 01.04.03,US 01.05.01.
 * Implemented the Notification page for entrants to see their notifications.
 * Connected firestore to store notifications for each unique entrant.
@@ -89,7 +91,7 @@ Discord meeting to discuss splitting tasks
 * Created supplementary app functionalities (eg. navigation buttons, main menu )
 
 
-- Sarang
+Sarang
 * Worked on issues for Entrants/implemented views for issues US 01.02.04, US 01.02.02, US 01.02.03
 * Implemented update profile page
 * Implemented delete profile page
@@ -99,7 +101,7 @@ Discord meeting to discuss splitting tasks
 * Updated Figma UI pages for Entrant corresponding to changed UI stories
 
 
-- Rehaan:
+Rehaan:
 * Worked on Organizer issues for lottery system and entrant list views - US 02.05.02, US 02.05.03, US 02.06.01, US 02.06.02.
 * Implemented Lottery.java: pure Java lottery engine with no Android or Firebase dependencies, randomly samples entrants from the waiting list using Collections.shuffle()
 * Implemented InvitedEntrantsActivity: queries waitlist_entries where status = "selected", fetches each user's name and email from the users collection, displays results in a list for the organizer
@@ -108,3 +110,4 @@ Discord meeting to discuss splitting tasks
 * Modified FirebaseHelper: added executeLotterySampling() with batch Firestore writes and notification creation, drawReplacementApplicant() which reuses executeLotterySampling with sampleSize=1, and getEntriesByEventAndStatus() for querying by event and status
 * Created UML class diagram for Part 3 halfway checkpoint covering all classes, relationships, navigation flows, and Firestore schema, exported as PNG and uploaded to GitHub Wiki
 * Created unit tests: LotteryTest (11 tests), WaitlistEntryTest (5 tests), all passing
+
