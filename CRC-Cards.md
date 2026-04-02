@@ -3,61 +3,127 @@
 
 | Responsibilities  | Collaborators  |
 | :---- | :---- |
-| Registers for an event  Participates in the lottery  Sign up as entrant Sign in using device ID View settings Delete profile Edit profile View notification settings Manage payments View selection criteria View all events View single event description Join waitlist for an event View waitlist Receive notifications for waitlist Accept invite Decline invite View waitlist history | Event  Lottery  Register Page Waiting List  |
+| Registers for an event | Event |
+Participates in the lottery | Lottery |
+Sign up as entrant Sign in using device ID View settings Delete profile Edit profile View notification settings Manage payments View selection criteria View all events View single event description Join waitlist for an event View waitlist  Accept invite Decline invite View waitlist history | Register Page, Waiting List  |
+Receive notifications for waitlist Receive a notification if chosen to be a co-organizer  
+ | Notification |
+Receive notification if invited to join private event | Notification, Private Event |
+Administrators are able to act as entrants | Admin |
+Can be a co-organizer with an organizer | Organizer |
+Accept or decline invitation to a private event | Organizer, Private event |
+View comments on an event 
+Post comments on an event | Comments |
+Search for events with keyword, with filtering | Events | 
+
+
 
 **Organizer**
 
 | Responsibilities  | Collaborators  |
 | :---- | :---- |
-| Sign up as organizer Sign in using device ID Create new event Create and update event poster Optionally set capacity of entrants Optionally turn on or off geolocation restrictions Create date and deadline of registration View an event View final entrants View waiting list View canceled entrants View invited entrants Remove entrants Replace entrants Replace canceled entrants View applicant profile Send notifications to entrants Notify all entrants Notify all canceled entrants Notify all enrolled entrants Notify all invited entrants Remove all canceled entrants Export list of final entrants as CSV Edit event Sample attendees View sampled entrants View entrants location | Register Page Entrants Event Map Organizer Organizer, Admin, Entrant Organizer |
+| Sign up as organizer Sign in using device ID Create new event | Register Page Entrants Event| 
+Create and update event poster Optionally set capacity of entrants Optionally turn on or off geolocation restrictions | Map | 
+Create date and deadline of registration View an event View final entrants View waiting list View canceled entrants View invited entrants | Organizer |
+Remove entrants Replace entrants Replace canceled entrants View applicant profile Send notifications to entrants Notify all entrants Notify all canceled entrants Notify all enrolled entrants Notify all invited entrants Remove all canceled entrants | Organizer, Admin, Entrants | 
+Export list of final entrants as CSV Edit event Sample attendees View sampled entrants View entrants location 
+| Organizer |
+Administrators are able to act as organizers | Admin |
+View and delete entrant comments 
+Make comments | Comments |
+Choose an entrant to be a co-organizer  | Entrants |
+Create a private event  | Private Event |
+Invite specific entrants to a private event | Entrants, Private event |
+Search for entrants to be invited to a private event | Entrants, Profile |
 
 **Administrator**
 
 | Responsibilities  | Collaborators  |
 | :---- | :---- |
-| Sign up as administrator Sign in using device ID View notification logs View organizers Remove organizers View users Manage users Remove users Manage events Remove events View uploaded images Remove uploaded images | Register Page Notifications Organizers Entrants Event |
+| Sign up as administrator Sign in using device ID | Register Page | View notification logs | Notifications | 
+View organizers Remove organizers | Organizers | 
+View users Manage users Remove users | Entrants |
+Manage events Remove events View uploaded images Remove uploaded images | Event |
+Remove event comments that violate app policy | Comments |
 
 **Event** 
 
 | Responsibilities  | Collaborators  |
 | :---- | :---- |
-| Store the name, description, time, place, price, capacity Can have entrants, be added to and removed from wait lists and enrolled lists  Be accessible with a QR code Has an event poster  Has a register close and open date Created and deleted  Store registration open and close dates Track event status Store geolocation requirement | Organizer Entrants, Waiting List, Lottery QR code  Event Poster Event Admin  Waiting list  Organizer, lottery map |
+| Store the name, description, time, place, price, capacity | Organizer |
+Can have entrants, be added to and removed from wait lists and enrolled lists | Entrants, Waiting List, Lottery | 
+Be accessible with a QR code | QR code |
+Has an event poster | Event Poster | 
+Has a register close and open date | Event |
+Created and deleted  | Admin |
+Store registration open and close dates | Waiting list |
+Track event status Store geolocation requirement 
+| Organizer, lottery map |
+Comments can be added | Entrant |
+Comments can be added or deleted | Organizer|
+Comments can be deleted | Admin |
+Keyword searchable and filterable in a search | Entrant | 
 
-**Waiting** **List** 
+**Waiting List** 
 
 | Responsibilities  | Collaborators  |
 | :---- | :---- |
-| Entrants can join and leave  Can be sampled by  Can be viewed, including entrant data Enforce max entrant number Sampled by the lottery  Return total number of entrants | Entrants  Organizer, lottery Organizer Event  Lottery Organizer |
+| Entrants can join and leave | Entrants |
+Can be sampled by  | Organizer, lottery |
+Can be viewed, including entrant data | Organizer |
+Enforce max entrant number | Event |
+Sampled by the lottery  | Lottery |
+Return total number of entrants | Organizer |
+Cannot be joined by co-organizers |Entrants|
 
 **Notification** 
 
 | Responsibilities  | Collaborators  |
 | :---- | :---- |
-| Notifies the entrant of their event registration status  Appears in notification logs  Created when the lottery is done  Allow entrant to opt out of notifications  | Entrant  Admin  Lottery Entrant |
+| Notifies the entrant of their event registration status | Entrants | 
+Appears in notification logs | Admin | 
+Created when the lottery is done | Lottery | 
+Allow entrant to opt out of notifications  | Entrants |
+Notifies the entrant if they have been selected to be a co-organizer for an event | Entrants | 
+Notifies the entrant if they have been invited to join the waiting list for a private event | Private Event | 
 
 **QR code** 
 
 | Responsibilities  | Collaborators  |
 | :---- | :---- |
-| Can be used to register for an event  Corresponds to an event  Displayed for entrants to register Generate a unique qr code for an event  | Entrants  Event  Organizer Event, organizer |
+| Can be used to register for an event  | Entrants |
+Corresponds to an event  | Event |
+Displayed for entrants to register | Organizer |
+Generate a unique qr code for an event  | Event, organizer  | 
 
 **Profile** 
 
 | Responsibilities  | Collaborators  |
 | :---- | :---- |
-| Can be created and deleted by the entrant Viewed in a list by admin  Removed from the event list  Can be viewed by an organizer  Stores personal info  | Entrant Admin  Admin  Organizer Admin, organizer, entrant |
+| Can be created and deleted by the entrant | Entrant |
+Viewed in a list by admin  | Admin |
+Removed from the event list  | Admin |
+Can be viewed by an organizer | Organizer |
+Stores personal info  | Admin, organizer, entrant |
+Users with an admin profile can act as an organizer and/or entrant | Admin |
 
 **Event poster**
 
 | Responsibilities  | Collaborators  |
 | :---- | :---- |
-| Put in the event description /page Can be added and removed  Organizer can upload, update, and remove the poster  | Event Admin   organizer |
+| Put in the event description page | Event |
+Can be added and removed  | Admin |
+Organizer can upload, update, and remove the poster | Organizer |
+Accessible via QR code | QR code |
+
 
 **Lottery**
 
 | Responsibilities  | Collaborators  |
 | :---- | :---- |
-| Chooses entrants for an event randomly from the waiting list Choose replacements when someone declines Track the accepted, selected, declined, cancelled status of users to events  | Waiting List  Waiting list, notification Entrant  |
+| Chooses entrants for an event randomly from the waiting list | Waiting List |
+Choose replacements when someone declines | Waiting list, notification |
+Track the accepted, selected, declined, cancelled status of users to events  Cannot be joined by an entrant who is a co-organizer | Entrant |
 
 **Register Page** 
 
@@ -70,4 +136,42 @@
 | Responsibilities  | Collaborators  |
 | :---- | :---- |
 | Shows entrant’s location  | Organizers |
+
+**Comments** 
+
+| Responsibilities  | Collaborators  |
+| :---- | :---- |
+|  Viewable Comments that violate app policy can be deleted | Admin |
+Can be viewed and deleted 
+Comments can be made | Organizer |
+Viewable Can be added | Entrants |
+
+
+
+**Private Event** 
+
+| Responsibilities  | Collaborators  |
+| :---- | :---- |
+| Store the name, description, time, place, price, capacity 
+| Organizer |
+Can have entrants, be added to and removed from wait lists and enrolled lists by invitation | Entrants, Private Event Waiting List, Lottery | 
+Has an event poster | Event Poster | 
+Has a register close and open date | Event |
+Created and deleted  | Admin |
+Store registration open and close dates | Private Event Waiting list |
+Track event status Store geolocation requirement 
+| Organizer, lottery map |
+Invite created | Organizers |
+
+
+**Private Event Waiting List** 
+
+| Responsibilities  | Collaborators  |
+| :---- | :---- |
+| Entrants can join and leave | Entrants |
+Can be sampled by  | Organizer, lottery |
+Can be viewed, including entrant data | Organizer |
+Enforce max entrant number | Event |
+Sampled by the lottery  | Lottery |
+Return total number of entrants | Organizer |
 
