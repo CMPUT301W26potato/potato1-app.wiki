@@ -6,17 +6,13 @@
 | Registers for an event | Event |
 Participates in the lottery | Lottery |
 Sign up as entrant Sign in using device ID View settings Delete profile Edit profile View notification settings Manage payments View selection criteria View all events View single event description Join waitlist for an event View waitlist  Accept invite Decline invite View waitlist history | Register Page, Waiting List  |
-Receive notifications for waitlist Receive a notification if chosen to be a co-organizer  
- | Notification |
+Receive notifications for waitlist Receive a notification if chosen to be a co-organizer  | Notification |
 Receive notification if invited to join private event | Notification, Private Event |
 Administrators are able to act as entrants | Admin |
 Can be a co-organizer with an organizer | Organizer |
 Accept or decline invitation to a private event | Organizer, Private event |
-View comments on an event 
-Post comments on an event | Comments |
+View comments on an event Post comments on an event | Comments |
 Search for events with keyword, with filtering | Events | 
-
-
 
 **Organizer**
 
@@ -26,10 +22,8 @@ Search for events with keyword, with filtering | Events |
 Create and update event poster Optionally set capacity of entrants Optionally turn on or off geolocation restrictions | Map | 
 Create date and deadline of registration View an event View final entrants View waiting list View canceled entrants View invited entrants | Organizer |
 Remove entrants Replace entrants Replace canceled entrants View applicant profile Send notifications to entrants Notify all entrants Notify all canceled entrants Notify all enrolled entrants Notify all invited entrants Remove all canceled entrants | Organizer, Admin, Entrants | 
-Export list of final entrants as CSV Edit event Sample attendees View sampled entrants View entrants location 
-| Organizer |
-Administrators are able to act as organizers | Admin |
-View and delete entrant comments 
+Export list of final entrants as CSV Edit event Sample attendees View sampled entrants View entrants location | Organizer |
+Administrators are able to act as organizers View and delete entrant comments | Admin |
 Make comments | Comments |
 Choose an entrant to be a co-organizer  | Entrants |
 Create a private event  | Private Event |
@@ -57,8 +51,7 @@ Has an event poster | Event Poster |
 Has a register close and open date | Event |
 Created and deleted  | Admin |
 Store registration open and close dates | Waiting list |
-Track event status Store geolocation requirement 
-| Organizer, lottery map |
+Track event status Store geolocation requirement | Organizer, lottery map |
 Comments can be added | Entrant |
 Comments can be added or deleted | Organizer|
 Comments can be deleted | Admin |
@@ -141,26 +134,21 @@ Track the accepted, selected, declined, cancelled status of users to events  Can
 
 | Responsibilities  | Collaborators  |
 | :---- | :---- |
-|  Viewable Comments that violate app policy can be deleted | Admin |
-Can be viewed and deleted 
+|  Viewable Comments that violate app policy can be deleted Can be viewed and deleted | Admin |
 Comments can be made | Organizer |
 Viewable Can be added | Entrants |
-
-
 
 **Private Event** 
 
 | Responsibilities  | Collaborators  |
 | :---- | :---- |
-| Store the name, description, time, place, price, capacity 
-| Organizer |
+| Store the name, description, time, place, price, capacity | Organizer |
 Can have entrants, be added to and removed from wait lists and enrolled lists by invitation | Entrants, Private Event Waiting List, Lottery | 
 Has an event poster | Event Poster | 
 Has a register close and open date | Event |
 Created and deleted  | Admin |
 Store registration open and close dates | Private Event Waiting list |
-Track event status Store geolocation requirement 
-| Organizer, lottery map |
+Track event status Store geolocation requirement | Organizer, lottery map |
 Invite created | Organizers |
 
 
