@@ -4,7 +4,7 @@ CMPUT 301 | Team Potato | Halfway Checkpoint
 
 ## Class Diagram
 
-![WaitWell UML Class Diagram](https://github.com/CMPUT301W26potato/potato1-app/blob/main/doc/WaitWell_UML.png)
+![WaitWell UML Class Diagram](https://github.com/CMPUT301W26potato/potato1-app/blob/main/doc/Final_WaitWell_UML.png)
 
 Author: Rehaan Sharma
 
