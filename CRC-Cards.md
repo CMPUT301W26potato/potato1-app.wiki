@@ -13,6 +13,9 @@ Can be a co-organizer with an organizer | Organizer |
 Accept or decline invitation to a private event | Organizer, Private event |
 View comments on an event Post comments on an event | Comments |
 Search for events with keyword, with filtering | Events | 
+View registration/selection history | Waiting list |
+View events on a calendar | Event | 
+Upload and delete profile picture | Profile
 
 **Organizer**
 
@@ -24,11 +27,13 @@ Create date and deadline of registration View an event View final entrants View 
 Remove entrants Replace entrants Replace canceled entrants View applicant profile Send notifications to entrants Notify all entrants Notify all canceled entrants Notify all enrolled entrants Notify all invited entrants Remove all canceled entrants | Organizer, Admin, Entrants | 
 Export list of final entrants as CSV Edit event Sample attendees View sampled entrants View entrants location | Organizer |
 Administrators are able to act as organizers View and delete entrant comments | Admin |
-Make comments | Comments |
+Make, view and delete comments | Comments |
 Choose an entrant to be a co-organizer  | Entrants |
 Create a private event  | Private Event |
 Invite specific entrants to a private event | Entrants, Private event |
 Search for entrants to be invited to a private event | Entrants, Profile |
+Edit an event | Event |
+Can view entrant profile | Entrant, Profile |
 
 **Administrator**
 
@@ -44,7 +49,7 @@ Remove event comments that violate app policy | Comments |
 
 | Responsibilities  | Collaborators  |
 | :---- | :---- |
-| Store the name, description, time, place, price, capacity | Organizer |
+| Store the name, description, time, place, price, capacity/waitlist limit| Organizer |
 Can have entrants, be added to and removed from wait lists and enrolled lists | Entrants, Waiting List, Lottery | 
 Be accessible with a QR code | QR code |
 Has an event poster | Event Poster | 
@@ -56,6 +61,7 @@ Comments can be added | Entrant |
 Comments can be added or deleted | Organizer|
 Comments can be deleted | Admin |
 Keyword searchable and filterable in a search | Entrant | 
+Store the number of registered entrants | Waiting list |
 
 **Waiting List** 
 
@@ -99,6 +105,7 @@ Removed from the event list  | Admin |
 Can be viewed by an organizer | Organizer |
 Stores personal info  | Admin, organizer, entrant |
 Users with an admin profile can act as an organizer and/or entrant | Admin |
+Upload, update, and remove profile image | Entrant |
 
 **Event poster**
 
@@ -117,6 +124,7 @@ Accessible via QR code | QR code |
 | Chooses entrants for an event randomly from the waiting list | Waiting List |
 Choose replacements when someone declines | Waiting list, notification |
 Track the accepted, selected, declined, cancelled status of users to events  Cannot be joined by an entrant who is a co-organizer | Entrant |
+Creates notifications when done | Notification |
 
 **Register Page** 
 
@@ -163,3 +171,11 @@ Enforce max entrant number | Event |
 Sampled by the lottery  | Lottery |
 Return total number of entrants | Organizer |
 
+**Waitlist Entry** 
+
+| Responsibilities  | Collaborators  |
+| :---- | :---- |
+| Store entrant's waitlist status | Entrant, Event |
+Store geolocation data when joined | Map |
+Store the join timestamp | Waiting List |
+Attach an entrant to an event | Entrant, Event |
