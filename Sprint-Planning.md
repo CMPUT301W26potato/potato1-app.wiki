@@ -229,6 +229,7 @@ Karina:
 * Javadocs and inline comments for all organiser and entrant files worked on in Part IV
 * Unit tests for all new files implemented in part IV
 * Main activity unit tests and Javadocs
+* Created OrganiserIntentTesting, with javadocs and tests for all organiser views on UI intent.
 
 Grace: 
 * Worked on issues with allowing Admin to have multiple profiles (entrant, organizer, admin) US 03.09.01
