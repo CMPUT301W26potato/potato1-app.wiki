@@ -1,7 +1,7 @@
 # WAITWELL PROJECT SPRINT PLANNING
 ### **PROJECT PART II**
 
-sprint planning - division of work, what they worked on (weeks) on another wiki page (start from mid feb - 3 to 4 weeks of sprint plans)
+Division of work and what each person worked on
 
 > **February 15-21 - INITIAL TASKS (PROJECT PART 2)**
 
